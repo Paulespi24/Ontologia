@@ -1,0 +1,1540 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/usuarioitc/ontologies/2026/5/untitled-ontology-6"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/usuarioitc/ontologies/2026/5/untitled-ontology-6">
+    <Prefix name="" IRI="http://www.semanticweb.org/usuarioitc/ontologies/2026/5/untitled-ontology-6/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal>A tutorial ontology for the Pizza domain</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#AjiDePepaTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#AnchovyTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#CaperTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#CarrotTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#CheeseTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#CheesyPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#ChickenTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#DeepPanBase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#GreenPepperTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#HamTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#HighCaloriePizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#InterestingPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#JalapenoPepperTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#LowCaloriePizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#MaizLojanoBase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#MushroomTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#NamedPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#OliveTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#ParmesanTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#PeaTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#PepperoniTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#PizzaBase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#PrawnTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#QuesilloLojanoTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#RedPepperTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#SalamiTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#SeafoodTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#Spiciness"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#SpicyBeefTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#SpicyPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#ThinAndCrispyBase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#TomatoTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#TunaTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://paulespi24.com#VegetarianPizza"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://paulespi24.com#hasBase"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://paulespi24.com#hasIngredient"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://paulespi24.com#hasSpiciness"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://paulespi24.com#isBaseOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://paulespi24.com#isIngredientOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://paulespi24.com#isToppingOf"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#Hot"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza5"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#Medium"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#Mild"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://paulespi24.com#TamalLojanoPizza1"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#CheesyPizza"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://paulespi24.com#Pizza"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+                <Class IRI="http://paulespi24.com#CheeseTopping"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#HighCaloriePizza"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://paulespi24.com#Pizza"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">400</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#InterestingPizza"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://paulespi24.com#Pizza"/>
+            <ObjectMinCardinality cardinality="3">
+                <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+                <Class IRI="http://paulespi24.com#PizzaTopping"/>
+            </ObjectMinCardinality>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#LowCaloriePizza"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://paulespi24.com#Pizza"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">400</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#Spiciness"/>
+        <ObjectOneOf>
+            <NamedIndividual IRI="http://paulespi24.com#Hot"/>
+            <NamedIndividual IRI="http://paulespi24.com#Medium"/>
+            <NamedIndividual IRI="http://paulespi24.com#Mild"/>
+        </ObjectOneOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#SpicyPizza"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://paulespi24.com#Pizza"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+                <ObjectHasValue>
+                    <ObjectProperty IRI="http://paulespi24.com#hasSpiciness"/>
+                    <NamedIndividual IRI="http://paulespi24.com#Hot"/>
+                </ObjectHasValue>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#SpicyPizza"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://paulespi24.com#Pizza"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+                <ObjectHasValue>
+                    <ObjectProperty IRI="http://paulespi24.com#hasSpiciness"/>
+                    <NamedIndividual IRI="http://paulespi24.com#Medium"/>
+                </ObjectHasValue>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://paulespi24.com#VegetarianPizza"/>
+        <ObjectIntersectionOf>
+            <Class IRI="http://paulespi24.com#Pizza"/>
+            <ObjectAllValuesFrom>
+                <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+                <ObjectUnionOf>
+                    <Class IRI="http://paulespi24.com#CheeseTopping"/>
+                    <Class IRI="http://paulespi24.com#VegetableTopping"/>
+                </ObjectUnionOf>
+            </ObjectAllValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AjiDePepaTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AjiDePepaTopping"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="http://paulespi24.com#hasSpiciness"/>
+            <NamedIndividual IRI="http://paulespi24.com#Medium"/>
+        </ObjectHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <Class IRI="http://paulespi24.com#NamedPizza"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#JalapenoPepperTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#PepperoniTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#TomatoTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <Class IRI="http://paulespi24.com#NamedPizza"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#PepperoniTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#TomatoTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#AnchovyTopping"/>
+        <Class IRI="http://paulespi24.com#SeafoodTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#CaperTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#CarrotTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#CheeseTopping"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#ChickenTopping"/>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#DeepPanBase"/>
+        <Class IRI="http://paulespi24.com#PizzaBase"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#GreenPepperTopping"/>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#HamTopping"/>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#JalapenoPepperTopping"/>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#JalapenoPepperTopping"/>
+        <ObjectHasValue>
+            <ObjectProperty IRI="http://paulespi24.com#hasSpiciness"/>
+            <NamedIndividual IRI="http://paulespi24.com#Hot"/>
+        </ObjectHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MaizLojanoBase"/>
+        <Class IRI="http://paulespi24.com#PizzaBase"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <Class IRI="http://paulespi24.com#NamedPizza"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#TomatoTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <ObjectUnionOf>
+                <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+                <Class IRI="http://paulespi24.com#TomatoTopping"/>
+            </ObjectUnionOf>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+        <Class IRI="http://paulespi24.com#CheeseTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#MushroomTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#NamedPizza"/>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#OliveTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#ParmesanTopping"/>
+        <Class IRI="http://paulespi24.com#CheeseTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#PeaTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#PepperoniTopping"/>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasBase"/>
+            <Class IRI="http://paulespi24.com#PizzaBase"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+        <DataSomeValuesFrom>
+            <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+            <Datatype abbreviatedIRI="xsd:integer"/>
+        </DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#PrawnTopping"/>
+        <Class IRI="http://paulespi24.com#SeafoodTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#QuesilloLojanoTopping"/>
+        <Class IRI="http://paulespi24.com#CheeseTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#RedPepperTopping"/>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SalamiTopping"/>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SeafoodTopping"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <Class IRI="http://paulespi24.com#NamedPizza"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#OliveTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#ParmesanTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#TomatoTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <ObjectUnionOf>
+                <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+                <Class IRI="http://paulespi24.com#OliveTopping"/>
+                <Class IRI="http://paulespi24.com#ParmesanTopping"/>
+                <Class IRI="http://paulespi24.com#TomatoTopping"/>
+            </ObjectUnionOf>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#Spiciness"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#SpicyBeefTopping"/>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <Class IRI="http://paulespi24.com#NamedPizza"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasBase"/>
+            <Class IRI="http://paulespi24.com#MaizLojanoBase"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#AjiDePepaTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#CarrotTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#ChickenTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#PeaTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <Class IRI="http://paulespi24.com#QuesilloLojanoTopping"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+            <ObjectUnionOf>
+                <Class IRI="http://paulespi24.com#AjiDePepaTopping"/>
+                <Class IRI="http://paulespi24.com#CarrotTopping"/>
+                <Class IRI="http://paulespi24.com#ChickenTopping"/>
+                <Class IRI="http://paulespi24.com#PeaTopping"/>
+                <Class IRI="http://paulespi24.com#QuesilloLojanoTopping"/>
+            </ObjectUnionOf>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#ThinAndCrispyBase"/>
+        <Class IRI="http://paulespi24.com#PizzaBase"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TomatoTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#TunaTopping"/>
+        <Class IRI="http://paulespi24.com#SeafoodTopping"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#AjiDePepaTopping"/>
+        <Class IRI="http://paulespi24.com#CaperTopping"/>
+        <Class IRI="http://paulespi24.com#CarrotTopping"/>
+        <Class IRI="http://paulespi24.com#MushroomTopping"/>
+        <Class IRI="http://paulespi24.com#OliveTopping"/>
+        <Class IRI="http://paulespi24.com#PeaTopping"/>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+        <Class IRI="http://paulespi24.com#TomatoTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#AnchovyTopping"/>
+        <Class IRI="http://paulespi24.com#PrawnTopping"/>
+        <Class IRI="http://paulespi24.com#TunaTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#CaperTopping"/>
+        <Class IRI="http://paulespi24.com#CarrotTopping"/>
+        <Class IRI="http://paulespi24.com#MushroomTopping"/>
+        <Class IRI="http://paulespi24.com#OliveTopping"/>
+        <Class IRI="http://paulespi24.com#PeaTopping"/>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+        <Class IRI="http://paulespi24.com#TomatoTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#CaperTopping"/>
+        <Class IRI="http://paulespi24.com#CarrotTopping"/>
+        <Class IRI="http://paulespi24.com#MushroomTopping"/>
+        <Class IRI="http://paulespi24.com#OliveTopping"/>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+        <Class IRI="http://paulespi24.com#TomatoTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#CaperTopping"/>
+        <Class IRI="http://paulespi24.com#MushroomTopping"/>
+        <Class IRI="http://paulespi24.com#OliveTopping"/>
+        <Class IRI="http://paulespi24.com#PepperTopping"/>
+        <Class IRI="http://paulespi24.com#TomatoTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#CheeseTopping"/>
+        <Class IRI="http://paulespi24.com#MeatTopping"/>
+        <Class IRI="http://paulespi24.com#SeafoodTopping"/>
+        <Class IRI="http://paulespi24.com#VegetableTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#ChickenTopping"/>
+        <Class IRI="http://paulespi24.com#HamTopping"/>
+        <Class IRI="http://paulespi24.com#PepperoniTopping"/>
+        <Class IRI="http://paulespi24.com#SalamiTopping"/>
+        <Class IRI="http://paulespi24.com#SpicyBeefTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#DeepPanBase"/>
+        <Class IRI="http://paulespi24.com#MaizLojanoBase"/>
+        <Class IRI="http://paulespi24.com#ThinAndCrispyBase"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#GreenPepperTopping"/>
+        <Class IRI="http://paulespi24.com#JalapenoPepperTopping"/>
+        <Class IRI="http://paulespi24.com#RedPepperTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#HamTopping"/>
+        <Class IRI="http://paulespi24.com#PepperoniTopping"/>
+        <Class IRI="http://paulespi24.com#SalamiTopping"/>
+        <Class IRI="http://paulespi24.com#SpicyBeefTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#MozzarellaTopping"/>
+        <Class IRI="http://paulespi24.com#ParmesanTopping"/>
+        <Class IRI="http://paulespi24.com#QuesilloLojanoTopping"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+        <Class IRI="http://paulespi24.com#PizzaBase"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#AmericanaHotPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#AmericanaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza4"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#MargheritaPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza5"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#Spiciness"/>
+        <NamedIndividual IRI="http://paulespi24.com#Mild"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#SohoPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://paulespi24.com#TamalLojanoPizza"/>
+        <NamedIndividual IRI="http://paulespi24.com#TamalLojanoPizza1"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">568</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">546</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaHotPizza3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">758</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">464</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">534</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#AmericanaPizza3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">534</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">263</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">683</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">567</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">327</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#MargheritaPizza5"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">254</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">612</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">425</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#SohoPizza3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">324</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <NamedIndividual IRI="http://paulespi24.com#TamalLojanoPizza1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">1300</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://paulespi24.com#hasBase"/>
+        <ObjectProperty IRI="http://paulespi24.com#hasIngredient"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+        <ObjectProperty IRI="http://paulespi24.com#hasIngredient"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://paulespi24.com#isBaseOf"/>
+        <ObjectProperty IRI="http://paulespi24.com#isIngredientOf"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://paulespi24.com#isToppingOf"/>
+        <ObjectProperty IRI="http://paulespi24.com#isIngredientOf"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://paulespi24.com#hasBase"/>
+        <ObjectProperty IRI="http://paulespi24.com#isBaseOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://paulespi24.com#hasIngredient"/>
+        <ObjectProperty IRI="http://paulespi24.com#isIngredientOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+        <ObjectProperty IRI="http://paulespi24.com#isToppingOf"/>
+    </InverseObjectProperties>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://paulespi24.com#hasBase"/>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://paulespi24.com#hasSpiciness"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://paulespi24.com#hasBase"/>
+        <Class IRI="http://paulespi24.com#PizzaBase"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://paulespi24.com#hasSpiciness"/>
+        <Class IRI="http://paulespi24.com#Spiciness"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="http://paulespi24.com#hasTopping"/>
+        <Class IRI="http://paulespi24.com#PizzaTopping"/>
+    </ObjectPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <Class IRI="http://paulespi24.com#Pizza"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://paulespi24.com#hasCaloricContent"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#AjiDePepaTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal inspirado en el ají de pepa lojano; aporta identidad regional y se modela con nivel de picor medio.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#AmericanaHotPizza</IRI>
+        <Literal xml:lang="es">Pizza nombrada de estilo americano que incorpora mozzarella, tomate, pepperoni y jalapeño; representa una variante picante dentro de la ontología.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#AmericanaPizza</IRI>
+        <Literal xml:lang="es">Pizza nombrada de estilo americano que se caracteriza por incluir mozzarella, tomate y pepperoni como ingredientes principales.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#AnchovyTopping</IRI>
+        <Literal xml:lang="es">Ingrediente de mariscos basado en anchoas; aporta un sabor salado e intenso dentro del grupo SeafoodTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#CaperTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal basado en alcaparras; se utiliza como topping complementario de sabor marcado.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#CarrotTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal basado en zanahoria; forma parte de la propuesta TamalLojanoPizza y aporta referencia a la preparación tradicional.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#CheeseTopping</IRI>
+        <Literal xml:lang="es">Categoría general que agrupa los toppings de queso utilizados como ingredientes de una pizza.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#CheesyPizza</IRI>
+        <Literal xml:lang="es">Clase definida para pizzas que tienen al menos un topping perteneciente a CheeseTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#ChickenTopping</IRI>
+        <Literal xml:lang="es">Ingrediente cárnico basado en pollo; representa la proteína principal de la pizza inspirada en el tamal lojano.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#DeepPanBase</IRI>
+        <Literal xml:lang="es">Tipo de base de pizza gruesa o profunda; es una especialización de PizzaBase.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#GreenPepperTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal de pimiento verde; pertenece a la categoría PepperTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#HamTopping</IRI>
+        <Literal xml:lang="es">Ingrediente cárnico basado en jamón; se clasifica como una especialización de MeatTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#HighCaloriePizza</IRI>
+        <Literal xml:lang="es">Clase definida para pizzas cuyo contenido calórico es igual o superior a 400 calorías según la propiedad hasCaloricContent.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#InterestingPizza</IRI>
+        <Literal xml:lang="es">Clase definida para pizzas que poseen como mínimo tres toppings, por lo que presentan una combinación más variada de ingredientes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#JalapenoPepperTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal de jalapeño; pertenece a PepperTopping y se modela con nivel de picor alto.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#LowCaloriePizza</IRI>
+        <Literal xml:lang="es">Clase definida para pizzas cuyo contenido calórico es menor a 400 calorías según la propiedad hasCaloricContent.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#MaizLojanoBase</IRI>
+        <Literal xml:lang="es">Base de pizza inspirada en el maíz lojano; conecta la receta de autor con ingredientes propios de la gastronomía de Loja.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#MargheritaPizza</IRI>
+        <Literal xml:lang="es">Pizza nombrada que tiene mozzarella y tomate como toppings característicos, siguiendo una composición clásica y simple.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#MeatTopping</IRI>
+        <Literal xml:lang="es">Categoría general que agrupa los toppings de origen cárnico utilizados como ingredientes de una pizza.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#MozzarellaTopping</IRI>
+        <Literal xml:lang="es">Ingrediente de queso mozzarella; se clasifica como CheeseTopping y aparece en varias pizzas nombradas del modelo.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#MushroomTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal basado en champiñones; se utiliza como topping dentro de VegetableTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#NamedPizza</IRI>
+        <Literal xml:lang="es">Categoría para pizzas con nombre propio y receta definida dentro de la ontología.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#OliveTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal basado en aceitunas; se usa como topping de sabor mediterráneo dentro de la ontología.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#ParmesanTopping</IRI>
+        <Literal xml:lang="es">Ingrediente de queso parmesano; se clasifica como CheeseTopping y aporta un sabor más intenso que otros quesos.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#PeaTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal basado en arvejas; forma parte de la TamalLojanoPizza por su relación con la preparación tradicional del tamal lojano.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#PepperTopping</IRI>
+        <Literal xml:lang="es">Categoría de ingredientes vegetales que agrupa diferentes tipos de pimientos utilizados como toppings.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#PepperoniTopping</IRI>
+        <Literal xml:lang="es">Ingrediente cárnico basado en pepperoni; se utiliza en pizzas de estilo americano dentro de la ontología.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#Pizza</IRI>
+        <Literal xml:lang="es">Clase principal de la ontología; representa una pizza que debe tener una base y un contenido calórico asociado.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#PizzaBase</IRI>
+        <Literal xml:lang="es">Categoría general que representa las bases sobre las que se construyen las pizzas.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#PizzaTopping</IRI>
+        <Literal xml:lang="es">Categoría general que representa todos los ingredientes o toppings que pueden colocarse sobre una pizza.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#PrawnTopping</IRI>
+        <Literal xml:lang="es">Ingrediente de mariscos basado en camarón o langostino; pertenece a SeafoodTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#QuesilloLojanoTopping</IRI>
+        <Literal xml:lang="es">Ingrediente de queso típico lojano; se clasifica como CheeseTopping y aporta identidad local a la TamalLojanoPizza.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#RedPepperTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal de pimiento rojo; pertenece a PepperTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#SalamiTopping</IRI>
+        <Literal xml:lang="es">Ingrediente cárnico basado en salami; se clasifica como MeatTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#SeafoodTopping</IRI>
+        <Literal xml:lang="es">Categoría general que agrupa los toppings de origen marino presentes en la ontología.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#SohoPizza</IRI>
+        <Literal xml:lang="es">Pizza nombrada que combina mozzarella, tomate, parmesano y aceituna como toppings característicos.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#Spiciness</IRI>
+        <Literal xml:lang="es">Clase que representa los niveles de picor disponibles en la ontología: suave, medio y alto.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#SpicyBeefTopping</IRI>
+        <Literal xml:lang="es">Ingrediente cárnico de res picante; pertenece a MeatTopping y representa un topping de sabor fuerte.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#SpicyPizza</IRI>
+        <Literal xml:lang="es">Clase definida para pizzas que tienen al menos un topping con nivel de picor medio o alto.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#TamalLojanoPizza</IRI>
+        <Literal xml:lang="es">Pizza de autor inspirada en el tamal lojano; utiliza base de maíz lojano y toppings de quesillo lojano, pollo, zanahoria, arveja y ají de pepa.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#ThinAndCrispyBase</IRI>
+        <Literal xml:lang="es">Tipo de base delgada y crujiente; es una especialización de PizzaBase.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#TomatoTopping</IRI>
+        <Literal xml:lang="es">Ingrediente vegetal basado en tomate; es uno de los toppings más comunes dentro de las pizzas nombradas.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#TunaTopping</IRI>
+        <Literal xml:lang="es">Ingrediente de mariscos basado en atún; se clasifica como SeafoodTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#VegetableTopping</IRI>
+        <Literal xml:lang="es">Categoría general que agrupa los toppings vegetales utilizados en la ontología.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://paulespi24.com#VegetarianPizza</IRI>
+        <Literal xml:lang="es">Clase definida para pizzas cuyos toppings pertenecen únicamente a CheeseTopping o VegetableTopping.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AjiDePepaTopping</IRI>
+        <Literal xml:lang="es">Topping de ají de pepa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaHotPizza</IRI>
+        <Literal xml:lang="es">Pizza americana picante</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaPizza</IRI>
+        <Literal xml:lang="es">Pizza americana</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AnchovyTopping</IRI>
+        <Literal xml:lang="es">Topping de anchoa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#CaperTopping</IRI>
+        <Literal xml:lang="es">Topping de alcaparra</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#CarrotTopping</IRI>
+        <Literal xml:lang="es">Topping de zanahoria</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#CheeseTopping</IRI>
+        <Literal xml:lang="es">Topping de queso</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#CheesyPizza</IRI>
+        <Literal xml:lang="es">Pizza con queso</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#ChickenTopping</IRI>
+        <Literal xml:lang="es">Topping de pollo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#DeepPanBase</IRI>
+        <Literal xml:lang="es">Base gruesa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#GreenPepperTopping</IRI>
+        <Literal xml:lang="es">Topping de pimiento verde</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#HamTopping</IRI>
+        <Literal xml:lang="es">Topping de jamón</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#HighCaloriePizza</IRI>
+        <Literal xml:lang="es">Pizza alta en calorías</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#InterestingPizza</IRI>
+        <Literal xml:lang="es">Pizza interesante</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#JalapenoPepperTopping</IRI>
+        <Literal xml:lang="es">Topping de jalapeño</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#LowCaloriePizza</IRI>
+        <Literal xml:lang="es">Pizza baja en calorías</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MaizLojanoBase</IRI>
+        <Literal xml:lang="es">Base de maíz lojano</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MargheritaPizza</IRI>
+        <Literal xml:lang="es">Pizza margarita</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MeatTopping</IRI>
+        <Literal xml:lang="es">Topping de carne</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MozzarellaTopping</IRI>
+        <Literal xml:lang="es">Topping de mozzarella</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MushroomTopping</IRI>
+        <Literal xml:lang="es">Topping de champiñón</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#NamedPizza</IRI>
+        <Literal xml:lang="es">Pizza nombrada</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#OliveTopping</IRI>
+        <Literal xml:lang="es">Topping de aceituna</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#ParmesanTopping</IRI>
+        <Literal xml:lang="es">Topping de parmesano</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#PeaTopping</IRI>
+        <Literal xml:lang="es">Topping de arveja</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#PepperTopping</IRI>
+        <Literal xml:lang="es">Topping de pimiento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#PepperoniTopping</IRI>
+        <Literal xml:lang="es">Topping de pepperoni</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#Pizza</IRI>
+        <Literal xml:lang="es">Pizza</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#PizzaBase</IRI>
+        <Literal xml:lang="es">Base de pizza</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#PizzaTopping</IRI>
+        <Literal xml:lang="es">Topping de pizza</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#PrawnTopping</IRI>
+        <Literal xml:lang="es">Topping de camarón</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#QuesilloLojanoTopping</IRI>
+        <Literal xml:lang="es">Topping de quesillo lojano</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#RedPepperTopping</IRI>
+        <Literal xml:lang="es">Topping de pimiento rojo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SalamiTopping</IRI>
+        <Literal xml:lang="es">Topping de salami</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SeafoodTopping</IRI>
+        <Literal xml:lang="es">Topping de mariscos</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SohoPizza</IRI>
+        <Literal xml:lang="es">Pizza Soho</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#Spiciness</IRI>
+        <Literal xml:lang="es">Nivel de picor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SpicyBeefTopping</IRI>
+        <Literal xml:lang="es">Topping de carne picante</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SpicyPizza</IRI>
+        <Literal xml:lang="es">Pizza picante</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#TamalLojanoPizza</IRI>
+        <Literal xml:lang="es">Pizza tamal lojano</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#ThinAndCrispyBase</IRI>
+        <Literal xml:lang="es">Base delgada y crujiente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#TomatoTopping</IRI>
+        <Literal xml:lang="es">Topping de tomate</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#TunaTopping</IRI>
+        <Literal xml:lang="es">Topping de atún</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#VegetableTopping</IRI>
+        <Literal xml:lang="es">Topping vegetal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#VegetarianPizza</IRI>
+        <Literal xml:lang="es">Pizza vegetariana</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#hasBase</IRI>
+        <Literal xml:lang="es">tiene base</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#hasIngredient</IRI>
+        <Literal xml:lang="es">tiene ingrediente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#hasSpiciness</IRI>
+        <Literal xml:lang="es">tiene nivel de picor</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#hasTopping</IRI>
+        <Literal xml:lang="es">tiene topping</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#isBaseOf</IRI>
+        <Literal xml:lang="es">es base de</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#isIngredientOf</IRI>
+        <Literal xml:lang="es">es ingrediente de</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#isToppingOf</IRI>
+        <Literal xml:lang="es">es topping de</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#hasCaloricContent</IRI>
+        <Literal xml:lang="es">tiene contenido calórico</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaHotPizza1</IRI>
+        <Literal xml:lang="es">Pizza americana picante 1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaHotPizza2</IRI>
+        <Literal xml:lang="es">Pizza americana picante 2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaHotPizza3</IRI>
+        <Literal xml:lang="es">Pizza americana picante 3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaPizza1</IRI>
+        <Literal xml:lang="es">Pizza americana 1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaPizza2</IRI>
+        <Literal xml:lang="es">Pizza americana 2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#AmericanaPizza3</IRI>
+        <Literal xml:lang="es">Pizza americana 3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#Hot</IRI>
+        <Literal xml:lang="es">Picor alto</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MargheritaPizza1</IRI>
+        <Literal xml:lang="es">Pizza margarita 1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MargheritaPizza2</IRI>
+        <Literal xml:lang="es">Pizza margarita 2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MargheritaPizza3</IRI>
+        <Literal xml:lang="es">Pizza margarita 3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MargheritaPizza4</IRI>
+        <Literal xml:lang="es">Pizza margarita 4</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#MargheritaPizza5</IRI>
+        <Literal xml:lang="es">Pizza margarita 5</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#Medium</IRI>
+        <Literal xml:lang="es">Picor medio</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#Mild</IRI>
+        <Literal xml:lang="es">Picor suave</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SohoPizza1</IRI>
+        <Literal xml:lang="es">Pizza Soho 1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SohoPizza2</IRI>
+        <Literal xml:lang="es">Pizza Soho 2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#SohoPizza3</IRI>
+        <Literal xml:lang="es">Pizza Soho 3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://paulespi24.com#TamalLojanoPizza1</IRI>
+        <Literal xml:lang="es">Pizza tamal lojano 1</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
